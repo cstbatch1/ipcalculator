@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <section class="flex items-center justify-center min-h-screen w-full">
+        <div class="container max-w-2xl rounded-md border border-emerald-500 p-4 shadow">
+            <h2 class="font-semibold text-xl">IP Calculator</h2>
+
+            <div class="flex items-center gap-2">
+                <!-- FIRST -->
+                <input type="text" id="oct-1" class=" input outline-0 py-2 my-4 flex-1" placeholder="192" required maxlength="3">
+                <span>.</span>
+                <!-- SECOND -->
+                <input type="text" id="oct-2" class="  input outline-0 py-2 my-4 flex-1" placeholder="168" required maxlength="3">
+                <span>.</span>
+                <!-- THIRD -->
+                <input type="text" id="oct-3" class=" input outline-0 py-2 my-4 flex-1" placeholder="10" required maxlength="3">
+                <span>.</span>
+                <!-- FOURTH -->
+                <input type="text" id="oct-4" class=" input outline-0 py-2 my-4 flex-1" placeholder="1" required maxlength="3">
+
+                <span>/</span>
+                <input id="cidr" type="text" class="input outline-0 flex-0 py-2 my-4 " placeholder="29" required maxlength="2">
+
+            </div>
+            <button id="submit" class="btn btn-accent w-full py-2 text-white cursor-pointer">Calculate</button>
+
+            <div class="overflow-x-auto my-4">
+                <table class="table table-zebra">
+                    <!-- head -->
+                    <thead>
+                        <tr>
+                            <th>Network IP</th>
+                            <th>First Host</th>
+                            <th>Last Host</th>
+                            <th>Broadcast IP</th>
+                            <th>Subnet Mask</th>
+                        </tr>
+                    </thead>
+                    <tbody id="result" >
+                    </tbody>
+                </table>
+<h1 id="emptyText" class="text-center text-gray-300 mt-4">No IP given.</h1>            </div>
+        </div>
+    </section>
+
+
+<script src="app.js"></script>
+</body>
+
+</html>
